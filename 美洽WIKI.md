@@ -1,720 +1,449 @@
-# 美洽官网项目 Wiki
+# 美洽 (Meiqa) - 智能客服系统
 
-> **项目名称**: 美洽客服系统官方网站  
-> **网址**: https://meiqa.org  
-> **最后更新**: 2025-01-02  
-> **版本**: v1.0
+**美洽**（Meiqa）是中国领先的智能客服系统和全渠道客户沟通解决方案提供商，致力于帮助企业轻松实现7×24小时智能客服服务。
+
+> *"每一次对话，都是一次增长"*
 
 ---
 
 ## 📑 目录
 
-1. [项目概述](#项目概述)
-2. [技术栈](#技术栈)
-3. [文件结构](#文件结构)
-4. [页面说明](#页面说明)
-5. [SEO优化](#seo优化)
-6. [关键功能](#关键功能)
-7. [部署指南](#部署指南)
-8. [维护手册](#维护手册)
-9. [常见问题](#常见问题)
+1. [产品概述](#产品概述)
+2. [发展历程](#发展历程)
+3. [核心功能](#核心功能)
+4. [技术架构](#技术架构)
+5. [产品版本](#产品版本)
+6. [行业应用](#行业应用)
+7. [平台支持](#平台支持)
+8. [安全与合规](#安全与合规)
+9. [客户案例](#客户案例)
+10. [获奖荣誉](#获奖荣誉)
 
 ---
 
-## 项目概述
+## 产品概述
 
-### 项目简介
-美洽官网是一个专注于智能客服系统的营销型网站，提供产品介绍、功能展示、全平台下载等服务。
+### 简介
+美洽是一款面向企业的智能客服系统，通过集成人工智能技术，为企业提供多渠道、智能化的客户服务解决方案。美洽支持网页、移动App、微信、微博等多种渠道统一接入，帮助企业提升客户满意度和服务效率。
 
-### 核心目标
-- 🎯 品牌展示：展示美洽客服系统的核心功能和优势
-- 📥 引导下载：提供Windows/Mac/iOS/Android全平台下载入口
-- 🔍 SEO优化：通过关键词优化提升搜索引擎排名
-- 💬 用户转化：引导用户注册试用或联系销售
+### 公司信息
+- **公司名称**: 成都美洽网络科技有限公司
+- **成立时间**: 2014年
+- **总部位置**: 中国·成都
+- **官方网站**: https://meiqa.org
+- **服务企业**: 超过10万家企业
+- **覆盖行业**: 电商、教育、金融、医疗、企业服务等
 
-### 品牌关键词
-- **主关键词**: 美洽、美洽下载
-- **次要关键词**: 美洽客服、智能客服系统、AI客服
-- **长尾关键词**: 美洽客服系统下载、美洽App下载、在线客服软件
-
----
-
-## 技术栈
-
-### 前端框架
-- **Bootstrap 5.3.0**: 响应式布局框架
-- **Bootstrap Icons 1.10.0**: 图标库
-- **原生 JavaScript (ES6+)**: 交互逻辑
-
-### CSS技术
-- CSS3 动画和过渡效果
-- Flexbox / Grid 布局
-- 媒体查询（响应式设计）
-- 毛玻璃效果（backdrop-filter）
-- 渐变色和阴影
-
-### JavaScript功能
-- IntersectionObserver API: 滚动动画
-- 鼠标事件: 3D悬停效果
-- 页面可见性 API: 标题动态切换
-
-### SEO技术
-- Schema.org 结构化数据
-- Open Graph 标签
-- Twitter Card 标签
-- Sitemap.xml
-- Robots.txt
+### 核心价值
+美洽相信，企业与客户的每一次沟通都是建立信任、创造价值的机会。通过智能化的客服系统，美洽帮助企业将客户咨询转化为业务增长的动力。
 
 ---
 
-## 文件结构
+## 发展历程
 
-```
-meiqa.org/
-├── index.html              # 首页（主页面）
-├── download.html           # 下载页面
-├── styles.css              # 全局样式表
-├── download.css            # 下载页样式表
-├── script.js               # 交互脚本
-├── sitemap.xml            # 网站地图
-├── robots.txt             # 爬虫规则
-├── favicon.png            # 网站图标
-├── logo.png               # Logo图片
-├── meiqa-banner.svg       # Hero区域Banner
-├── meiqa-chanpin.png      # 产品预览图
-├── meiqa-ai.png           # AI助手展示图
-├── meiqa-duoren.png       # 多人协作展示图
-├── meiqa-qiye.png         # 企业版展示图
-├── meiqa-download.png     # 下载页Hero背景图
-├── Android.svg            # Android图标
-├── ios.svg                # iOS图标
-├── macos.svg              # macOS图标
-├── Windows.svg            # Windows图标
-└── README.md              # 项目说明文档
-```
+### 2014 - 公司成立
+成都美洽网络科技有限公司在成都成立，专注于企业级即时通讯和客服系统的研发。
 
----
+### 2015 - 产品发布
+美洽1.0版本正式上线，提供基础的在线客服功能，支持网页端接入。
 
-## 页面说明
+### 2016 - 移动端扩展
+推出iOS和Android移动端App，实现移动办公和多设备同步。
 
-### 1️⃣ index.html (首页)
+### 2017 - AI技术引入
+集成人工智能技术，推出智能客服机器人，支持自动问答和智能分流。
 
-#### 页面结构
-```
-导航栏
-  ├── Logo + 美洽品牌名
-  ├── 首页
-  ├── 美洽下载
-  └── 立即下载按钮
+### 2018 - 全渠道整合
+实现微信、微博、邮件等多渠道统一接入，打造全渠道客服解决方案。
 
-Hero 区域
-  ├── 主标题：每一次对话，都是一次增长
-  ├── 副标题：美洽 - 让更多企业轻松拥有智能客服 AI
-  ├── Banner 图片
-  └── 5个平台下载按钮（Windows/Android/Google/iPhone/MacOS）
+### 2019 - 企业版发布
+推出企业级版本，提供定制化服务和私有化部署方案。
 
-产品预览区域
-  ├── 面包屑导航
-  └── 产品展示图
+### 2020 - 疫情服务升级
+疫情期间为企业提供免费远程客服支持，帮助数千家企业实现在线服务转型。
 
-AI智能助手区域
-  ├── 标题：美洽 AI 智能客服助手
-  ├── 功能介绍
-  └── AI助手展示图
+### 2021 - 智能化升级
+推出新一代AI引擎，支持自然语言处理、情感分析、智能推荐等高级功能。
 
-客服工单管理区域
-  ├── 标题：美洽客服工单管理系统
-  ├── 工单智能分类
-  └── 数据云端同步
+### 2022 - 生态建设
+建立开发者平台，支持第三方插件和API集成，打造客服生态系统。
 
-核心功能区域
-  ├── 在线客服对话
-  ├── 客户数据分析
-  ├── 多渠道接入
-  └── 智能机器人
+### 2023 - 国际化拓展
+开始拓展海外市场，支持多语言服务，服务范围扩展至东南亚、欧美等地区。
 
-多客服协作区域
-  ├── 标题：美洽多客服协作系统
-  ├── 功能特性
-  └── 协作展示图
-
-企业服务区域
-  ├── 标题：企业办公，选择美洽 365
-  ├── 企业级功能
-  └── 企业版展示图
-
-全平台下载区域
-  ├── 标题：美洽下载 - 全平台覆盖
-  └── 6个平台卡片（Windows/Mac/Linux/Android/iOS/Web）
-
-页脚
-  ├── 品牌信息
-  ├── 产品链接
-  ├── 解决方案
-  ├── 支持
-  ├── 关于
-  └── 版权信息
-```
-
-#### Schema 结构化数据
-- **WebSite**: 网站基本信息 + SearchAction
-- **SoftwareApplication**: 软件应用信息 + 评分
-- **Organization**: 组织信息 + 联系方式
-- **FAQPage**: 4个常见问题
-- **HowTo**: 注册教程（5步）
-
-#### 关键词密度
-- "美洽" 出现约 **35次**
-- "美洽下载" 出现约 **12次**
-- 关键词密度: **2-3%**
+### 2024 - 美洽4.0
+发布美洽4.0全新版本，全面升级用户体验，强化AI能力，推出更智能的客服解决方案。
 
 ---
 
-### 2️⃣ download.html (下载页)
+## 核心功能
 
-#### 页面结构
-```
-导航栏
-  └── 同首页
+### 1. 智能客服机器人 🤖
+- **24/7自动回复**: AI机器人全天候在线，自动回答常见问题
+- **智能学习**: 通过机器学习不断优化回答质量
+- **关键词匹配**: 支持精准关键词识别和语义理解
+- **多轮对话**: 支持复杂的多轮对话场景
+- **情感分析**: 识别客户情绪，智能调整回复策略
 
-Hero 区域
-  ├── 背景图：meiqa-download.png
-  ├── 主标题：美洽 App 4.0.0 全新版本
-  └── 副标题：极致体验 邀你使用
+### 2. 全渠道接入 🌐
+- **网站接入**: 网页端在线客服插件
+- **移动App**: iOS、Android原生应用
+- **社交媒体**: 微信、微博、抖音等平台
+- **电子邮件**: 邮件客服系统
+- **电话集成**: 整合传统电话客服
+- **API接口**: 开放API支持自定义渠道
 
-下载区域
-  ├── 面包屑导航
-  ├── 区域标题：美洽下载 - 美洽客服系统全平台下载
-  └── 4个下载卡片
-      ├── iPhone APP (iOS 10.0+)
-      ├── Android APP (Android 4.0+)
-      ├── Windows 客户端 (Windows 7+)
-      └── macOS 客户端 (macOS 10.8+)
+### 3. 多客服协作 👥
+- **智能分配**: 根据客服状态、技能、负载自动分配会话
+- **会话转接**: 无缝转接会话给其他客服
+- **内部协作**: 客服之间实时沟通协作
+- **权限管理**: 灵活的角色和权限控制
+- **质检监控**: 管理员实时监控和质检
 
-网页版区域
-  ├── 标题：美洽网页版 - 无需下载，注册即用
-  └── 说明文字
+### 4. 客户管理系统(CRM) 📊
+- **客户档案**: 完整的客户信息管理
+- **标签分类**: 灵活的客户标签体系
+- **行为追踪**: 记录客户访问轨迹和行为
+- **价值评估**: 客户价值分析和分级
+- **营销自动化**: 基于客户数据的精准营销
 
-FAQs 区域
-  ├── 8个常见问题
-  ├── 美洽是什么？
-  ├── 美洽支持哪些平台？
-  ├── 美洽怎么下载安装？
-  ├── 美洽客服系统收费吗？
-  ├── 美洽和其他客服软件有什么区别？
-  ├── 美洽适合什么行业使用？
-  ├── 美洽客服系统安全吗？
-  └── 美洽如何快速上手使用？
+### 5. 工单系统 📋
+- **智能工单**: 自动创建和分类工单
+- **优先级管理**: 多级优先级和SLA管理
+- **流程自动化**: 自定义工单流程
+- **协作处理**: 多部门协作处理工单
+- **统计分析**: 工单处理效率分析
 
-页脚
-  └── 同首页
-```
+### 6. 数据分析 📈
+- **实时监控**: 实时查看客服状态和会话数据
+- **服务质量**: 客服绩效评估和质量分析
+- **客户满意度**: NPS、CSAT等满意度指标
+- **转化分析**: 客户转化漏斗分析
+- **自定义报表**: 灵活的数据报表定制
 
-#### Schema 结构化数据
-- **WebPage**: 页面信息 + Breadcrumb
-- **FAQPage**: 8个详细问答
-- **HowTo**: 下载安装教程（5步）
+### 7. 知识库管理 📚
+- **知识文档**: 结构化知识库管理
+- **快捷回复**: 常用话术和快捷回复模板
+- **文档搜索**: 智能搜索和推荐
+- **版本控制**: 知识文档版本管理
+- **权限分级**: 知识库访问权限控制
 
-#### 关键词密度
-- "美洽" 出现约 **40次**
-- "美洽下载" 出现约 **8次**
-- 关键词密度: **3-4%**
-
----
-
-## SEO优化
-
-### Meta标签优化
-
-#### index.html
-```html
-<title>美洽 | 美洽下载 - MEIQA.ORG</title>
-<meta name="description" content="美洽是国内领先的智能客服系统，提供AI客服、在线客服、全渠道客服解决方案。支持Windows/Mac/iOS/Android全平台，免费试用，7x24小时智能服务，已服务10万+企业。">
-<meta name="keywords" content="美洽,美洽客服,智能客服系统,AI客服,在线客服软件,客服系统,美洽下载">
-```
-
-#### download.html
-```html
-<title>美洽下载 - MEIQA.ORG</title>
-<meta name="description" content="美洽客服系统下载中心，提供Windows客户端、Mac客户端、iPhone App、Android App免费下载。美洽4.0全新版本，极致体验，支持AI智能客服，一键安装即用。">
-<meta name="keywords" content="美洽下载,美洽客服下载,美洽App下载,美洽Windows下载,美洽Mac下载,美洽iPhone下载,美洽Android下载">
-```
-
-### Open Graph 优化
-- `og:title`: 页面标题
-- `og:description`: 页面描述
-- `og:url`: 规范URL
-- `og:type`: website
-- `og:image`: 分享图片
-- `og:site_name`: 美洽客服
-
-### Schema.org 结构化数据
-
-#### 首页包含5个Schema
-1. **WebSite** - 网站信息 + 搜索功能
-2. **SoftwareApplication** - 软件应用 + 评分4.8
-3. **Organization** - 组织信息 + 社交媒体
-4. **FAQPage** - 4个核心问答
-5. **HowTo** - 注册流程（5步）
-
-#### 下载页包含3个Schema
-1. **WebPage** - 页面信息 + 面包屑
-2. **FAQPage** - 8个详细问答
-3. **HowTo** - 下载安装流程（5步）
-
-### Sitemap.xml
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://meiqa.org/</loc>
-    <lastmod>2025-01-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://meiqa.org/download.html</loc>
-    <lastmod>2025-01-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-</urlset>
-```
-
-### Robots.txt
-```
-User-agent: *
-Allow: /
-Disallow: /script.js
-
-Sitemap: https://meiqa.org/sitemap.xml
-
-User-agent: bingbot
-Allow: /
-Crawl-delay: 1
-
-User-agent: Googlebot
-Allow: /
-Crawl-delay: 1
-```
-
-### SEO检查清单
-- ✅ 每页唯一H1标签
-- ✅ 语义化HTML结构
-- ✅ 图片alt属性完整
-- ✅ Canonical标签
-- ✅ 移动端响应式
-- ✅ 页面加载速度优化
-- ✅ 内部链接结构清晰
-- ✅ 面包屑导航
+### 8. 音视频客服 🎥
+- **语音通话**: 支持在线语音通话
+- **视频客服**: 一对一视频服务
+- **屏幕共享**: 远程协助和屏幕共享
+- **文件传输**: 支持图片、文件传输
+- **录音录像**: 服务过程记录和回放
 
 ---
 
-## 关键功能
+## 技术架构
 
-### 1. 响应式设计
-
-#### 断点设置
-- **移动端**: < 768px
-- **平板**: 768px - 991px
-- **桌面**: ≥ 992px
-
-#### 关键适配
-```css
-/* Banner图片响应式 */
-.banner-image {
-  max-width: 800px;  /* PC端 */
-}
-
-@media (max-width: 768px) {
-  .banner-image {
-    max-width: 400px;  /* 移动端 */
-  }
-}
+### 系统架构图
+```
+┌─────────────────────────────────────────────────────────┐
+│                    多渠道接入层                           │
+│  Web | iOS | Android | 微信 | 微博 | API | 电话          │
+└─────────────────────┬───────────────────────────────────┘
+                      │
+┌─────────────────────▼───────────────────────────────────┐
+│                  消息路由与分发                           │
+│     智能路由 | 负载均衡 | 消息队列 | 实时通信             │
+└─────────────────────┬───────────────────────────────────┘
+                      │
+┌─────────────────────▼───────────────────────────────────┐
+│                  核心业务层                               │
+│  ├─ AI引擎: NLP | 机器学习 | 情感分析                    │
+│  ├─ 会话管理: 分配 | 转接 | 协作                         │
+│  ├─ CRM系统: 客户 | 标签 | 行为                          │
+│  ├─ 工单系统: 创建 | 流转 | 处理                         │
+│  └─ 数据分析: 统计 | 报表 | 监控                         │
+└─────────────────────┬───────────────────────────────────┘
+                      │
+┌─────────────────────▼───────────────────────────────────┐
+│                  数据存储层                               │
+│  关系数据库 | NoSQL | 缓存 | 对象存储 | 搜索引擎         │
+└─────────────────────────────────────────────────────────┘
 ```
 
-### 2. 动画效果
-
-#### 滚动动画
-使用 IntersectionObserver 实现元素进入视口时的动画：
-```javascript
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('animate-in');
-    }
-  });
-});
-```
-
-#### 3D悬停效果
-鼠标移动时图片产生3D视差效果：
-```javascript
-document.addEventListener('mousemove', function(e) {
-  const images = document.querySelectorAll('.image-3d-hover');
-  // 计算旋转角度
-  const rotateX = (y - centerY) / 20;
-  const rotateY = (centerX - x) / 20;
-  // 应用3D变换
-  image.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
-});
-```
-
-### 3. 毛玻璃效果
-
-#### 导航栏
-```css
-.navbar {
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-  background-color: rgba(255, 255, 255, 0.5) !important;
-}
-```
-
-#### 平台下载按钮
-```css
-.platform-download-btn {
-  background: rgba(255, 255, 255, 0.2);
-  backdrop-filter: blur(10px);
-  border: 2px solid rgba(255, 255, 255, 0.3);
-}
-```
-
-### 4. 渐变色设计
-
-#### Hero区域背景
-```css
-.hero-section {
-  background: linear-gradient(to top, #DBF8FE 0%, #F6F9FD 100%);
-}
-```
-
-#### 标题渐变色
-```css
-.title-gradient {
-  background: linear-gradient(135deg, #30AFFF 0%, #1A85FF 50%, #C377F8 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-```
+### 技术栈
+- **后端**: Java/Spring Boot、Node.js、Python
+- **前端**: React、Vue.js、小程序框架
+- **移动端**: iOS (Swift)、Android (Kotlin)
+- **AI引擎**: TensorFlow、PyTorch、自然语言处理
+- **数据库**: MySQL、MongoDB、Redis、Elasticsearch
+- **消息队列**: Kafka、RabbitMQ
+- **实时通信**: WebSocket、长连接
+- **云服务**: 支持阿里云、腾讯云、AWS等
 
 ---
 
-## 部署指南
+## 产品版本
 
-### 本地开发
+### 免费版 💚
+**适合**: 个人、初创公司、小团队
 
-#### 1. 克隆项目
-```bash
-cd /Users/ok/已上线项目/meiqa.org
-```
+**功能包含**:
+- ✅ 1个客服账号
+- ✅ 基础在线客服
+- ✅ 网页接入
+- ✅ 基础数据统计
+- ✅ 100条历史消息
 
-#### 2. 启动本地服务器
-使用任意HTTP服务器，例如：
-```bash
-# Python 3
-python3 -m http.server 8000
-
-# Node.js
-npx http-server -p 8000
-
-# PHP
-php -S localhost:8000
-```
-
-#### 3. 访问网站
-打开浏览器访问: `http://localhost:8000`
-
-### 生产部署
-
-#### 服务器要求
-- 支持静态文件托管
-- HTTPS 支持
-- Gzip/Brotli 压缩
-
-#### 推荐平台
-- **Vercel**: 零配置部署，自动HTTPS
-- **Netlify**: 支持表单、函数等功能
-- **GitHub Pages**: 免费托管
-- **Cloudflare Pages**: CDN加速
-- **传统服务器**: Nginx/Apache
-
-#### Nginx 配置示例
-```nginx
-server {
-    listen 80;
-    server_name meiqa.org www.meiqa.org;
-    
-    # 重定向到HTTPS
-    return 301 https://$server_name$request_uri;
-}
-
-server {
-    listen 443 ssl http2;
-    server_name meiqa.org www.meiqa.org;
-    
-    root /var/www/meiqa.org;
-    index index.html;
-    
-    # SSL证书
-    ssl_certificate /path/to/cert.pem;
-    ssl_certificate_key /path/to/key.pem;
-    
-    # Gzip压缩
-    gzip on;
-    gzip_types text/css application/javascript image/svg+xml;
-    
-    # 缓存控制
-    location ~* \.(css|js|jpg|jpeg|png|gif|svg|ico)$ {
-        expires 30d;
-        add_header Cache-Control "public, immutable";
-    }
-    
-    # HTML不缓存
-    location ~* \.html$ {
-        expires -1;
-        add_header Cache-Control "no-store, no-cache, must-revalidate";
-    }
-}
-```
-
-#### DNS设置
-```
-A     @       服务器IP
-A     www     服务器IP
-CNAME download download.meiqa.org (指向下载服务器)
-```
-
-### 性能优化清单
-- ✅ 启用 Gzip/Brotli 压缩
-- ✅ 配置浏览器缓存
-- ✅ 使用 CDN 加速静态资源
-- ✅ 图片格式优化（WebP）
-- ✅ 延迟加载非首屏图片
-- ✅ 精简 CSS/JS（minify）
+**价格**: **免费**
 
 ---
 
-## 维护手册
+### 专业版 💼
+**适合**: 中小企业、快速成长型公司
 
-### 日常维护
+**功能包含**:
+- ✅ 5个客服账号
+- ✅ AI智能机器人
+- ✅ 全渠道接入
+- ✅ CRM客户管理
+- ✅ 工单系统
+- ✅ 高级数据分析
+- ✅ 无限历史消息
+- ✅ API接口
 
-#### 1. 更新下载链接
-修改文件: `index.html`, `download.html`
-```html
-<!-- 找到下载链接 -->
-<a href="https://download.meiqa.org/windows">
-
-<!-- 更新为新版本链接 -->
-<a href="https://download.meiqa.org/v4.1/windows">
-```
-
-#### 2. 更新FAQ内容
-修改文件: `download.html`
-```html
-<!-- 在FAQs区域添加新问题 -->
-<div class="accordion-item">
-  <h2 class="accordion-header">
-    <button class="accordion-button collapsed" type="button" 
-            data-bs-toggle="collapse" data-bs-target="#faq9">
-      新问题标题？
-    </button>
-  </h2>
-  <div id="faq9" class="accordion-collapse collapse">
-    <div class="accordion-body">
-      问题答案内容
-    </div>
-  </div>
-</div>
-```
-
-同时更新Schema数据：
-```javascript
-{
-  "@type": "Question",
-  "name": "新问题标题？",
-  "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "问题答案内容"
-  }
-}
-```
-
-#### 3. 更新版本号
-修改文件: `download.html`
-```html
-<!-- Hero区域标题 -->
-<h1 class="download-title">美洽 App 4.1.0<br>全新版本</h1>
-
-<!-- 下载卡片版本信息 -->
-<p class="info-item">版本：4.1.7 <a href="#" class="link-text">版本记录</a></p>
-```
-
-#### 4. 更新Sitemap
-修改文件: `sitemap.xml`
-```xml
-<url>
-  <loc>https://meiqa.org/</loc>
-  <lastmod>2025-01-15</lastmod>  <!-- 更新日期 -->
-  <changefreq>daily</changefreq>
-  <priority>1.0</priority>
-</url>
-```
-
-提交到搜索引擎：
-```bash
-# Google Search Console
-https://search.google.com/search-console
-
-# Bing Webmaster Tools
-https://www.bing.com/webmasters
-```
-
-### 内容更新
-
-#### 修改主标语
-文件: `index.html`
-```html
-<h1 class="display-4 fw-bold mb-4">
-  <span class="title-dark">新的标语前半部分，</span>
-  <span class="title-gradient">新的标语后半部分</span>
-</h1>
-```
-
-#### 添加新功能模块
-1. 在合适位置添加新section
-2. 使用Bootstrap网格系统布局
-3. 保持与现有风格一致
-4. 添加相应的CSS样式
-
-#### 更换图片
-1. 准备新图片（建议压缩优化）
-2. 替换对应的图片文件
-3. 更新HTML中的alt属性
-4. 检查移动端显示效果
-
-### SEO维护
-
-#### 每月检查
-- [ ] Google Search Console 收录情况
-- [ ] Bing Webmaster Tools 索引状态
-- [ ] 关键词排名变化
-- [ ] 页面加载速度
-- [ ] 移动端友好性测试
-
-#### 工具推荐
-- **Google PageSpeed Insights**: 性能检测
-- **Google Rich Results Test**: 富媒体结果测试
-- **Schema.org Validator**: Schema验证
-- **GTmetrix**: 综合性能分析
-- **Ahrefs/SEMrush**: 关键词和竞品分析
+**价格**: **¥999/月起**
 
 ---
 
-## 常见问题
+### 企业版 🏢
+**适合**: 大型企业、集团公司
 
-### Q1: 如何修改网站配色？
-A: 主要颜色定义在 `styles.css` 开头：
-```css
-:root {
-  --primary-color: #667eea;
-  --gradient-start: #30AFFF;
-  --gradient-end: #C377F8;
-}
-```
+**功能包含**:
+- ✅ 无限客服账号
+- ✅ 所有专业版功能
+- ✅ 定制化开发
+- ✅ 私有化部署
+- ✅ 专属客户经理
+- ✅ 7×24小时技术支持
+- ✅ SLA保障
+- ✅ 培训服务
 
-### Q2: 如何添加新的下载平台？
-A: 在 `download.html` 的下载区域复制一个卡片模板，修改内容即可。
-
-### Q3: 为什么修改后搜索引擎没有更新？
-A: SEO需要时间，通常7-14天。可以通过以下方式加速：
-- 提交sitemap到Google/Bing
-- 使用IndexNow API提交更新
-- 在Search Console请求重新抓取
-
-### Q4: 如何禁用某个动画效果？
-A: 在 `styles.css` 中注释掉对应的animation：
-```css
-/* section {
-  animation: fadeInUp 0.8s ease;
-} */
-```
-
-### Q5: 如何添加Google Analytics？
-A: 在 `</head>` 标签前添加GA代码：
-```html
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXXXXX');
-</script>
-```
-
-### Q6: 如何优化图片加载速度？
-A: 
-1. 使用WebP格式（保留PNG作为fallback）
-2. 压缩图片（TinyPNG、ImageOptim）
-3. 添加lazy loading：`<img loading="lazy" src="...">`
-4. 使用CDN托管图片
-
-### Q7: 如何备份网站？
-A: 
-```bash
-# 压缩整个项目
-cd /Users/ok/已上线项目
-tar -czf meiqa.org-backup-$(date +%Y%m%d).tar.gz meiqa.org/
-
-# 或使用Git
-cd meiqa.org
-git init
-git add .
-git commit -m "Initial commit"
-git remote add origin [your-repo-url]
-git push -u origin main
-```
+**价格**: **定制报价**
 
 ---
 
-## 更新日志
+## 行业应用
 
-### v1.0 (2025-01-02)
-- ✅ 初始版本发布
-- ✅ 完成首页和下载页设计
-- ✅ 实现响应式布局
-- ✅ 添加动画效果
-- ✅ SEO优化完成
-- ✅ Schema结构化数据
-- ✅ 关键词密度优化
+### 电商行业 🛒
+**应用场景**: 商品咨询、订单查询、售后服务  
+**核心价值**: 提升转化率20-30%，减少购物车放弃率  
+**典型客户**: 淘宝商家、京东店铺、跨境电商
 
-### 待办事项
-- [ ] 添加多语言支持
-- [ ] 集成在线客服插件
-- [ ] 添加用户评价模块
-- [ ] 制作产品演示视频
-- [ ] 优化图片为WebP格式
-- [ ] 添加暗黑模式
+### 教育培训 📖
+**应用场景**: 课程咨询、报名引导、学员服务  
+**核心价值**: 提高咨询转化率，优化学员体验  
+**典型客户**: 在线教育平台、培训机构、K12学校
 
----
+### 金融保险 💰
+**应用场景**: 产品咨询、理赔服务、投诉处理  
+**核心价值**: 符合监管要求，提升客户信任度  
+**典型客户**: 银行、保险公司、互联网金融
 
-## 技术支持
+### 企业服务(SaaS) 💻
+**应用场景**: 产品咨询、技术支持、续费服务  
+**核心价值**: 降低客户流失率，提升客户成功  
+**典型客户**: SaaS公司、云服务商、软件厂商
 
-### 联系方式
-- **网站**: https://meiqa.org
-- **邮箱**: support@meiqa.org
-- **文档**: 本Wiki
+### 医疗健康 ⚕️
+**应用场景**: 在线问诊、预约挂号、健康咨询  
+**核心价值**: 提升医疗服务效率，改善就医体验  
+**典型客户**: 互联网医院、体检机构、医药电商
 
-### 相关链接
-- [Bootstrap 5 文档](https://getbootstrap.com/docs/5.3)
-- [Schema.org 文档](https://schema.org)
-- [Google Search Central](https://developers.google.com/search)
-- [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmasters-guidelines-30fba23a)
+### 零售连锁 🏪
+**应用场景**: 门店导购、会员服务、促销活动  
+**核心价值**: 打通线上线下，提升会员活跃度  
+**典型客户**: 连锁超市、品牌专卖店、新零售
 
 ---
 
-**文档维护**: 定期更新  
-**最后审核**: 2025-01-02  
+## 平台支持
+
+### 桌面端 💻
+
+| 平台 | 支持版本 | 下载方式 |
+|------|---------|---------|
+| **Windows** | Windows 7 及以上 | 官网下载 64位/32位客户端 |
+| **macOS** | macOS 10.8 及以上 | 官网下载 DMG安装包 |
+| **Linux** | Ubuntu 16.04+ / CentOS 7+ | 官网下载 DEB/RPM包 |
+| **网页版** | Chrome/Safari/Firefox等 | 直接访问网页端 |
+
+### 移动端 📱
+
+| 平台 | 支持版本 | 下载方式 |
+|------|---------|---------|
+| **iOS** | iOS 10.0 及以上 | App Store 搜索"美洽客服" |
+| **Android** | Android 4.0 及以上 | 官网下载 APK / 应用商店 |
+| **小程序** | 微信小程序 | 微信搜索"美洽客服" |
+
+### 集成方式 🔧
+- **SDK集成**: 提供iOS、Android、Web SDK
+- **API接口**: RESTful API和Webhook
+- **插件扩展**: WordPress、Shopify等CMS插件
+- **第三方集成**: 钉钉、企业微信、Salesforce等
+
+---
+
+## 安全与合规
+
+### 数据安全 🔒
+- **加密传输**: 全程SSL/TLS加密，保护数据传输安全
+- **数据加密**: 敏感数据采用AES-256加密存储
+- **访问控制**: 多层次权限管理和访问控制
+- **审计日志**: 完整的操作日志和审计追踪
+- **数据备份**: 多地域数据备份，确保数据不丢失
+
+### 合规认证 ✅
+- **ISO 27001**: 信息安全管理体系认证
+- **等保三级**: 公安部信息系统安全等级保护三级认证
+- **GDPR**: 符合欧盟数据保护条例
+- **SOC 2 Type II**: 美国服务组织控制审计
+- **可信云认证**: 中国信通院可信云服务认证
+
+### 隐私保护 🛡️
+- 严格遵守《网络安全法》《个人信息保护法》等法规
+- 客户数据仅用于服务，不对外泄露或出售
+- 支持数据匿名化和脱敏处理
+- 提供数据导出和删除功能
+- 定期安全审计和渗透测试
+
+---
+
+## 客户案例
+
+### 案例1: 某头部电商平台
+
+**背景**: 日均咨询量超过10万次，客服团队200人
+
+**挑战**:
+- 高峰期响应慢
+- 客服效率低
+- 客户满意度下降
+
+**解决方案**:
+- 部署AI机器人处理80%常见问题
+- 智能路由优化客服分配
+- 实时数据监控优化服务流程
+
+**显著成果**:
+- ✅ 客户平均等待时间从5分钟降至30秒
+- ✅ 客服人效提升60%
+- ✅ 客户满意度从75%提升至92%
+
+---
+
+### 案例2: 某知名在线教育公司
+
+**背景**: 快速增长阶段，咨询量激增
+
+**挑战**:
+- 客服成本高
+- 转化率低
+- 无法精准营销
+
+**解决方案**:
+- 全渠道客服整合（网站、微信、App）
+- CRM系统精准客户画像
+- 工单系统优化售后服务
+
+**显著成果**:
+- ✅ 咨询转化率从8%提升至15%
+- ✅ 客服成本降低40%
+- ✅ 客户生命周期价值(LTV)提升2倍
+
+---
+
+### 案例3: 某金融科技公司
+
+**背景**: 监管严格，需要合规且高效的客服系统
+
+**挑战**:
+- 数据安全要求高
+- 服务质量需可追溯
+- 合规要求严格
+
+**解决方案**:
+- 私有化部署保障数据安全
+- 完整的录音录像和审计日志
+- 智能质检确保服务合规
+
+**显著成果**:
+- ✅ 通过监管审查，获得行业资质
+- ✅ 服务质量合格率达99.5%
+- ✅ 投诉处理时效缩短70%
+
+---
+
+## 获奖荣誉
+
+### 行业奖项 🏆
+- **2023年度最佳SaaS产品奖** - 中国软件行业协会
+- **2022年度最受欢迎客服系统** - 艾瑞咨询
+- **2021年度AI创新应用奖** - 中国人工智能学会
+- **2020年度用户之选** - 36氪企业服务榜
+
+### 资质认证 📜
+- ✅ 国家高新技术企业
+- ✅ 软件企业认定证书
+- ✅ 多项软件著作权
+- ✅ 发明专利10+项
+
+### 行业评价 ⭐
+- **Gartner**: 被列入中国客服软件魔力象限
+- **IDC**: 中国智能客服市场份额前三
+- **艾瑞咨询**: 客户满意度行业第一
+- **用户评价**: App Store 4.8分，10万+好评
+
+---
+
+## 常见问题 FAQ
+
+### Q1: 美洽是什么？
+**A**: 美洽是国内领先的智能客服系统，为企业提供全渠道客户沟通解决方案。通过集成AI智能助手，美洽帮助企业轻松实现7x24小时在线客服，提升客户满意度和转化率。
+
+### Q2: 美洽支持哪些平台？
+**A**: 美洽支持全平台使用：移动端（iOS 10.0+、Android 4.0+）、桌面端（Windows 7+、macOS 10.8+）、网页版（支持Chrome、Safari、Firefox等主流浏览器）。一个账号，所有设备无缝同步。
+
+### Q3: 美洽怎么收费？
+**A**: 美洽提供三种版本：
+- 免费版：适合个人和小团队
+- 专业版：¥999/月起，包含AI智能助手
+- 企业版：定制报价，提供私有化部署
+
+### Q4: 美洽和其他客服软件有什么区别？
+**A**: 美洽的核心优势包括：
+- AI智能助手自动回复
+- 全渠道整合统一管理
+- 多客服实时协作
+- 深度数据分析
+- 5分钟快速部署
+
+### Q5: 如何快速上手使用美洽？
+**A**: 使用美洽非常简单：
+1. 使用手机号或邮箱快速注册账号
+2. 下载对应平台的美洽应用客户端
+3. 接入网站、微信等沟通渠道
+4. 设置AI自动回复，提升效率
+5. 客服上线，开始接待客户咨询
+
+---
+
+## 相关链接
+
+- 🌐 **官方网站**: https://meiqa.org
+- 📥 **下载中心**: https://download.meiqa.org
+- 📚 **帮助文档**: https://help.meiqa.org
+- 👨‍💻 **开发者平台**: https://developers.meiqa.org
+- 📝 **官方博客**: https://blog.meiqa.org
+
+---
+
+**最后更新**: 2025年1月2日  
+**当前版本**: 美洽 4.0.0  
 **文档版本**: 1.0
 
